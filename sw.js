@@ -1,4 +1,4 @@
-const CACHE_NAME = 'joseon-history-v3';
+const CACHE_NAME = 'joseon-history-v4';
 const ASSETS = [
   './',
   './index.html',

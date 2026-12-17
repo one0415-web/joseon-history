@@ -287,7 +287,7 @@ function kingCard(king) {
         <button class="king-toggle" data-king="${king.id}" aria-expanded="${expanded}">
           <span class="seal">${king.syllable}</span>
           <span class="king-head-main">
-            <span class="king-name">${king.name}<span class="king-rank">${king.rank}</span></span>
+            <span class="king-name">${king.name}<span class="king-rank">${king.rank}</span><span class="king-realname">본명 ${king.realName}</span></span>
             <span class="king-reign">${reignLabel(king)} · 재위 ${king.reign[1] - king.reign[0]}년</span>
           </span>
           <span class="chevron" aria-hidden="true">${expanded ? '▴' : '▾'}</span>

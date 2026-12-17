@@ -4,6 +4,7 @@ export const kings = [
   {
     id: 1,
     name: '태조',
+    realName: '이성계',
     syllable: '태',
     rank: '왕',
     reign: [1392, 1398],
@@ -22,6 +23,7 @@ export const kings = [
   {
     id: 2,
     name: '정종',
+    realName: '이방과',
     syllable: '정',
     rank: '왕',
     reign: [1398, 1400],
@@ -39,6 +41,7 @@ export const kings = [
   {
     id: 3,
     name: '태종',
+    realName: '이방원',
     syllable: '태',
     rank: '왕',
     reign: [1400, 1418],
@@ -59,6 +62,7 @@ export const kings = [
   {
     id: 4,
     name: '세종',
+    realName: '이도',
     syllable: '세',
     rank: '왕',
     reign: [1418, 1450],
@@ -85,6 +89,7 @@ export const kings = [
   {
     id: 5,
     name: '문종',
+    realName: '이향',
     syllable: '문',
     rank: '왕',
     reign: [1450, 1452],
@@ -102,6 +107,7 @@ export const kings = [
   {
     id: 6,
     name: '단종',
+    realName: '이홍위',
     syllable: '단',
     rank: '왕',
     reign: [1452, 1455],
@@ -119,6 +125,7 @@ export const kings = [
   {
     id: 7,
     name: '세조',
+    realName: '이유',
     syllable: '세',
     rank: '왕',
     reign: [1455, 1468],
@@ -138,6 +145,7 @@ export const kings = [
   {
     id: 8,
     name: '예종',
+    realName: '이광',
     syllable: '예',
     rank: '왕',
     reign: [1468, 1469],
@@ -153,6 +161,7 @@ export const kings = [
   {
     id: 9,
     name: '성종',
+    realName: '이혈',
     syllable: '성',
     rank: '왕',
     reign: [1469, 1494],
@@ -176,6 +185,7 @@ export const kings = [
   {
     id: 10,
     name: '연산군',
+    realName: '이융',
     syllable: '연',
     rank: '군',
     reign: [1494, 1506],
@@ -194,6 +204,7 @@ export const kings = [
   {
     id: 11,
     name: '중종',
+    realName: '이역',
     syllable: '중',
     rank: '왕',
     reign: [1506, 1544],
@@ -214,6 +225,7 @@ export const kings = [
   {
     id: 12,
     name: '인종',
+    realName: '이호',
     syllable: '인',
     rank: '왕',
     reign: [1544, 1545],
@@ -229,6 +241,7 @@ export const kings = [
   {
     id: 13,
     name: '명종',
+    realName: '이환',
     syllable: '명',
     rank: '왕',
     reign: [1545, 1567],
@@ -247,6 +260,7 @@ export const kings = [
   {
     id: 14,
     name: '선조',
+    realName: '이연',
     syllable: '선',
     rank: '왕',
     reign: [1567, 1608],
@@ -272,6 +286,7 @@ export const kings = [
   {
     id: 15,
     name: '광해군',
+    realName: '이혼',
     syllable: '광',
     rank: '군',
     reign: [1608, 1623],
@@ -296,6 +311,7 @@ export const kings = [
   {
     id: 16,
     name: '인조',
+    realName: '이종',
     syllable: '인',
     rank: '왕',
     reign: [1623, 1649],
@@ -317,6 +333,7 @@ export const kings = [
   {
     id: 17,
     name: '효종',
+    realName: '이호',
     syllable: '효',
     rank: '왕',
     reign: [1649, 1659],
@@ -334,6 +351,7 @@ export const kings = [
   {
     id: 18,
     name: '현종',
+    realName: '이연',
     syllable: '현',
     rank: '왕',
     reign: [1659, 1674],
@@ -351,6 +369,7 @@ export const kings = [
   {
     id: 19,
     name: '숙종',
+    realName: '이순',
     syllable: '숙',
     rank: '왕',
     reign: [1674, 1720],
@@ -373,6 +392,7 @@ export const kings = [
   {
     id: 20,
     name: '경종',
+    realName: '이윤',
     syllable: '경',
     rank: '왕',
     reign: [1720, 1724],
@@ -389,6 +409,7 @@ export const kings = [
   {
     id: 21,
     name: '영조',
+    realName: '이금',
     syllable: '영',
     rank: '왕',
     reign: [1724, 1776],
@@ -410,6 +431,7 @@ export const kings = [
   {
     id: 22,
     name: '정조',
+    realName: '이산',
     syllable: '정',
     rank: '왕',
     reign: [1776, 1800],
@@ -433,6 +455,7 @@ export const kings = [
   {
     id: 23,
     name: '순조',
+    realName: '이공',
     syllable: '순',
     rank: '왕',
     reign: [1800, 1834],
@@ -455,6 +478,7 @@ export const kings = [
   {
     id: 24,
     name: '헌종',
+    realName: '이환',
     syllable: '헌',
     rank: '왕',
     reign: [1834, 1849],
@@ -473,6 +497,7 @@ export const kings = [
   {
     id: 25,
     name: '철종',
+    realName: '이변',
     syllable: '철',
     rank: '왕',
     reign: [1849, 1863],
@@ -493,6 +518,7 @@ export const kings = [
   {
     id: 26,
     name: '고종',
+    realName: '이명복 (이희)',
     syllable: '고',
     rank: '왕',
     reign: [1863, 1907],
@@ -526,6 +552,7 @@ export const kings = [
   {
     id: 27,
     name: '순종',
+    realName: '이척',
     syllable: '순',
     rank: '왕',
     reign: [1907, 1910],
