@@ -1,0 +1,19 @@
+{
+  "name": "조선 왕조사",
+  "short_name": "조선사",
+  "description": "태정태세문단세로 만나는 조선 27왕의 역사와 같은 시기 세계사",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F0E4",
+  "theme_color": "#B4412B",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
