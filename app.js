@@ -191,6 +191,10 @@ const state = {
 };
 
 function kingIllustration(king) {
+  if (king.image) {
+    return `<img class="king-art king-photo" src="${king.image}" alt="${king.name} 초상" loading="lazy" />`;
+  }
+
   const accent = ACCENTS[(king.id - 1) % ACCENTS.length];
 
   return `
@@ -303,6 +307,7 @@ function kingCard(king) {
                 ${kingIllustration(king)}
                 <div class="king-portrait-text">
                   <span class="king-portrait-label">${king.name} · ${king.rank}</span>
+                  <span class="king-portrait-age">즉위 만 ${king.crownedAge}세</span>
                   <p>${king.summary}</p>
                 </div>
               </div>
