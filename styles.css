@@ -436,6 +436,7 @@ input {
 
 .king-photo {
   object-fit: cover;
+  object-position: top center;
   border-radius: 22px;
   box-shadow: 0 4px 14px rgba(38, 49, 58, 0.16);
 }

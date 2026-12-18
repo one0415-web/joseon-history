@@ -1,4 +1,4 @@
-const CACHE_NAME = 'joseon-history-v7';
+const CACHE_NAME = 'joseon-history-v8';
 const ASSETS = [
   './',
   './index.html',
@@ -7,6 +7,16 @@ const ASSETS = [
   './data.js',
   './manifest.webmanifest',
   './icons/icon.svg',
+  './images/kings/1.jpg',
+  './images/kings/4.png',
+  './images/kings/7.jpg',
+  './images/kings/14.jpg',
+  './images/kings/19.png',
+  './images/kings/21.jpg',
+  './images/kings/22.jpg',
+  './images/kings/25.jpg',
+  './images/kings/26.jpg',
+  './images/kings/27.jpg',
 ];
 
 self.addEventListener('install', (event) => {
